@@ -33,7 +33,7 @@ struct ContentView: View {
                                 )
                             Text("還沒有儲存的旅行")
                                 .font(.headline)
-                            Text("點上面的按鈕建立你的第一份行前清單吧！")
+                            Text("點擊上方按鈕建立你的第一份行前清單吧！")
                                 .font(.caption)
                                 .foregroundStyle(.secondary)
                         }
