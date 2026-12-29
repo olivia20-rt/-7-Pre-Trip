@@ -62,24 +62,6 @@
 
 ---
 
-### 📸 Screenshots
-
-<div align="center">
-
-| 🏠 Home Trip List | ✍️ Live Preview & Basic Info | 📅 Smart Date Range Picker |
-| :---: | :---: | :---: |
-| <img src="docs/images/home.png" alt="Home Trip List" width="230" /> | <img src="docs/images/editor-preview.png" alt="Trip Editor Live Preview" width="230" /> | <img src="docs/images/editor-calendar.png" alt="MultiDatePicker Range" width="230" /> |
-| **Browse saved trips with cover thumbnails & accent dots** | **Real-time journal card, stamp color & `PhotosPicker`** | **2-tap departure & return selection auto-fills days** |
-
-| 🌡️ Weather, Toggles & Notes | 📖 Trip Overview | 🗓️ Daily Itinerary Timeline |
-| :---: | :---: | :---: |
-| <img src="docs/images/editor-form.png" alt="Travelers Weather and Toggles" width="230" /> | <img src="docs/images/trip-detail.png" alt="Trip Detail Overview" width="230" /> | <img src="docs/images/trip-itinerary.png" alt="Daily Itinerary Timeline" width="230" /> |
-| **Travelers stepper, temperature clothing tips & checklist** | **Cover banner, date summary, tag pills & memo card** | **Horizontal day pills & chronological stop timeline** |
-
-</div>
-
----
-
 ### 🗂️ Project Structure
 
 ```text
@@ -95,7 +77,7 @@
 │   ├── JournalTheme.swift         # Models (TripDraft, ItineraryItem), JSON store & theme
 │   └── Assets.xcassets            # AppIcon & AccentColor
 └── docs/
-    └── images/                    # README screenshots, app icon & operation GIF
+    └── images/                    # README media assets (app icon & demo GIF)
 ```
 
 | File | Responsibility |
@@ -141,7 +123,7 @@
 - 📅 **智慧兩點式日期區間選取** — 結合 `MultiDatePicker`：只要先點「出發日」、再點「回程日」，系統便會自動補滿中間所有日期並計算總天數。
 - 🌡️ **同行人數與氣溫穿搭建議** — 透過 `Stepper` 設定同行人數，滑動預估氣溫（`-5°C` ~ `35°C`）即可即時顯示對應的穿搭提醒。
 - 🛂 **出國檢核與封面照片** — 一鍵切換「攜帶護照」、「購買國外網路 / eSIM」開關，支援透過 `PhotosPicker` 挑選專屬封面照與撰寫行前備忘錄。
-- 🗓️ **每日行程時間軸規劃** — 在旅程詳情頁可依 `Day 1`、`Day 2`… 横向切換天數，透過彈出表單新增包含時間、地點與備註的每日行程。
+- 🗓️ **每日行程時間軸規劃** — 在旅程詳情頁可依 `Day 1`、`Day 2`… 橫向切換天數，透過彈出表單新增包含時間、地點與備註的每日行程。
 - 📋 **一鍵複製摘要與本機自動存檔** — 支援將格式化後的行前摘要一鍵複製到剪貼簿（`UIPasteboard`），方便貼到通訊軟體分享；所有資料皆自動儲存於本機 JSON（`pre_trip_drafts.json`）。
 
 ---
@@ -154,24 +136,6 @@
 
 <br />
 <sub>完整操作流程：新增「京都」行前清單、即時預覽同步、兩點自動補滿日期區間、切換出國檢核項目、蓋章存檔，並新增 Day 1 行程「清水寺」。</sub>
-
-</div>
-
----
-
-### 📸 畫面截圖
-
-<div align="center">
-
-| 🏠 我的旅行清單 | ✍️ 即時預覽與基本資料 | 📅 智慧日期區間選擇 |
-| :---: | :---: | :---: |
-| <img src="docs/images/home.png" alt="主畫面旅行清單" width="230" /> | <img src="docs/images/editor-preview.png" alt="即時預覽與基本資料" width="230" /> | <img src="docs/images/editor-calendar.png" alt="旅行日期區間選擇" width="230" /> |
-| **瀏覽已儲存的旅行卡片，含封面縮圖與代表色點** | **即時更新的手帳預覽卡、戳章配色與封面照選擇** | **點選「出發日」與「回程日」自動補滿天數** |
-
-| 🌡️ 人數氣溫、檢核與備忘 | 📖 旅程總覽詳情 | 🗓️ 每日行程規劃 |
-| :---: | :---: | :---: |
-| <img src="docs/images/editor-form.png" alt="同行人數氣溫與注意事項" width="230" /> | <img src="docs/images/trip-detail.png" alt="旅程總覽詳情" width="230" /> | <img src="docs/images/trip-itinerary.png" alt="每日行程規劃" width="230" /> |
-| **同行人數、預估氣溫穿搭提示與出國開關** | **封面大圖、日期統計、標籤膠囊與備忘錄卡片** | **可切換每日分頁並依時間排序顯示行程地點** |
 
 </div>
 
@@ -192,7 +156,7 @@
 │   ├── JournalTheme.swift         # 資料模型、JSON 讀寫、主題色票與文字格式化
 │   └── Assets.xcassets            # App 圖示與 AccentColor
 └── docs/
-    └── images/                    # README 截圖、App Icon 與操作示範 GIF
+    └── images/                    # README 圖片資源（App Icon 與操作示範 GIF）
 ```
 
 | 檔案名稱 | 主要職責 |

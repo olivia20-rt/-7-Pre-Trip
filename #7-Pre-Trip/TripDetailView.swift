@@ -104,7 +104,7 @@ struct TripDetailView: View {
                     }
 
                     if itemsForSelectedDay.isEmpty {
-                        Text("這一天還沒排行程，點下面按鈕新增第一個地點吧！")
+                        Text("這一天還沒排行程，點擊下方按鈕新增第一個地點吧！")
                             .font(.caption)
                             .foregroundStyle(.secondary)
                             .padding(.vertical, 8)
